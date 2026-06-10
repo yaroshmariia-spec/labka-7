@@ -8,6 +8,7 @@ public class BankTerminal
 
     public void Withdraw(int amount)
     {
+        Console.WriteLine($"BankTerminal: Зняття {amount} грн...");
         OnMoneyWithdraw?.Invoke(amount);
         OnMoneyWithdrawEvent?.Invoke(amount);
     }
